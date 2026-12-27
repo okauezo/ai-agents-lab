@@ -1,0 +1,15 @@
+# chaves e segredos
+.env
+.env.*
+!.env.example
+
+# ambiente e arquivos gerados do Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# dados locais do Qdrant
+qdrant_storage/
+
+# macOS
+.DS_Store
