@@ -35,4 +35,5 @@ while True:
     if not pergunta:
         continue
     messages.append({"role": "user", "content": pergunta})
-    response =
+    
+    response = cliente.messages.create()
