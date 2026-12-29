@@ -11,18 +11,6 @@ system_prompt = (
    
 )
 
-response = client.messages.create(
-    model="claude-haiku-5-5",
-    max_tokens=16000,
-    system=system_prompt,
-    messages=[
-        {
-            "role": "user",
-            "content": "Me explique o que são os 4p em Marketing",
-        }
-    ],
-)
-
 messages = []
 
 print ("Pergunte algo (ou digite 'sair' para encerrar):")
@@ -42,3 +30,5 @@ while True:
         system=system_prompt,
         messages=messages,
     )
+    
+    messages.append({"role": "assistant", "content":response.content})
