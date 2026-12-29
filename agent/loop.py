@@ -32,3 +32,8 @@ while True:
     )
     
     messages.append({"role": "assistant", "content":response.content})
+    
+    print("\nAssistente: ", end="")
+    for block in response.content:
+        if block.type == "text":
+            print(block.text)
