@@ -1,5 +1,9 @@
 import ast
 import operator
+import urllib.parse
+import urllib.request
+import xml.entree.ElementTree as ET
+
 
 OPERATORS = {
     ast.Add: operator.add,
